@@ -1,0 +1,68 @@
+schema = 1
+id = "kotost_pale_sky"
+name = "Kotost · Pale Sky"
+version = "0.2.0"
+api = "0.2"
+description = "Бледное небо, дымка и тёплый контровой свет для дневных встреч с исполинами."
+authors = ["Kotost"]
+license = "MIT"
+shared = ["day.wgsl", "clouds.wgsl"]
+
+[sky]
+file = "veil.wgsl"
+name = "Облачный покров"
+
+[[post]]
+file = "air.wgsl"
+name = "Даль и тени"
+
+[shadow]
+resolution = 2048
+distance = 112.0
+option = "shade"
+
+[[options]]
+id = "cloud_cover"
+name = "Слоистые облака"
+type = "float"
+default = 0.88
+min = 0.0
+max = 1.0
+step = 0.04
+
+[[options]]
+id = "mist"
+name = "Воздушная дымка"
+type = "float"
+default = 0.6
+min = 0.0
+max = 1.0
+step = 0.04
+
+[[options]]
+id = "chroma"
+name = "Насыщенность"
+type = "float"
+default = 0.44
+min = 0.0
+max = 1.0
+step = 0.04
+
+[[options]]
+id = "glare"
+name = "Солнечный ореол"
+type = "float"
+default = 0.8
+min = 0.0
+max = 1.2
+step = 0.04
+
+[[options]]
+id = "shade"
+name = "Мягкие тени"
+type = "float"
+default = 0.4
+min = 0.0
+max = 0.8
+step = 0.04
+
